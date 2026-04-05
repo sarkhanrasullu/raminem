@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>General English Platform — Bakı's #1 English Learning Hub</title>
+  <meta name="description" content="Master English from A0 to C2 with Baku's #1 English learning platform. Interactive lessons, grammar, vocabulary, listening, reading, and more." />
+  <meta property="og:title" content="General English Platform" />
+  <meta property="og:description" content="Baku's #1 English learning platform. Master English from Beginner to Advanced." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Animated background particles -->
+  <div class="bg-particles" aria-hidden="true">
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+  </div>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-logo" id="nav-logo-link">
+        <span class="logo-icon">🌟</span>
+        <span class="logo-text">General<span class="logo-accent">English</span></span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#levels" class="nav-link">Levels</a></li>
+        <li><a href="#resources" class="nav-link">Resources</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="#levels" class="btn btn-primary btn-sm" id="start-learning-nav">Start Learning</a>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobile-menu" role="navigation" aria-label="Mobile navigation">
+    <ul>
+      <li><a href="#home" class="mobile-link">Home</a></li>
+      <li><a href="#levels" class="mobile-link">Levels</a></li>
+      <li><a href="#resources" class="mobile-link">Resources</a></li>
+      <li><a href="#about" class="mobile-link">About</a></li>
+    </ul>
+  </div>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home">
+    <div class="hero-container">
+      <div class="hero-content">
+        <div class="hero-badge" id="hero-badge">
+          <span class="badge-dot"></span>
+          <span>Baku's #1 English Platform</span>
+        </div>
+        <h1 class="hero-title">
+          Master English<br />
+          <span class="hero-title-gradient">From Zero to Hero</span>
+        </h1>
+        <p class="hero-description">
+          Your complete English learning journey — from absolute beginner to advanced fluency. Interactive lessons, curated resources, and structured learning paths for every level.
+        </p>
+        <div class="hero-actions">
+          <a href="#levels" class="btn btn-primary btn-lg" id="hero-cta-primary">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+            Start Your Journey
+          </a>
+          <a href="#resources" class="btn btn-ghost btn-lg" id="hero-cta-secondary">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polygon points="10,8 16,12 10,16 10,8"/></svg>
+            Explore Resources
+          </a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <span class="stat-number">6+</span>
+            <span class="stat-label">CEFR Levels</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-number">100+</span>
+            <span class="stat-label">Resources</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-number">#1</span>
+            <span class="stat-label">In Baku</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-image-wrap">
+        <div class="hero-image-glow"></div>
+        <img src="hero.png" alt="English learning illustration with glowing ABC letters, books, and graduation cap" class="hero-image" id="hero-illustration" loading="eager" />
+        <div class="hero-floating-card card-1">
+          <span class="fc-icon">📚</span>
+          <div>
+            <div class="fc-title">Vocabulary</div>
+            <div class="fc-sub">2000+ words</div>
+          </div>
+        </div>
+        <div class="hero-floating-card card-2">
+          <span class="fc-icon">🎯</span>
+          <div>
+            <div class="fc-title">Interactive</div>
+            <div class="fc-sub">Lesson exercises</div>
+          </div>
+        </div>
+        <div class="hero-floating-card card-3">
+          <span class="fc-icon">🎵</span>
+          <div>
+            <div class="fc-title">Music Time</div>
+            <div class="fc-sub">Learn via songs</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator" aria-label="Scroll down">
+      <div class="scroll-dot"></div>
+    </div>
+  </section>
+
+  <!-- ===== LEVELS SECTION ===== -->
+  <section class="levels-section" id="levels">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Learning Path</div>
+        <h2 class="section-title">Choose Your <span class="gradient-text">Level</span></h2>
+        <p class="section-desc">Each level is carefully structured with comprehensive materials to guide you from your first word to full fluency.</p>
+      </div>
+
+      <div class="levels-grid">
+
+        <!-- A0 Beginner -->
+        <div class="level-card" id="level-a0" data-level="A0">
+          <div class="level-badge-wrap">
+            <div class="level-badge badge-a0">A0</div>
+            <div class="level-difficulty">Beginner</div>
+          </div>
+          <h3 class="level-title">Absolute Beginner</h3>
+          <p class="level-desc">Start your English journey from scratch. Build a strong foundation with basic vocabulary, simple grammar, and fun activities.</p>
+          <div class="level-resources">
+            <a href="https://interactive.nicepage.io/" target="_blank" rel="noopener" class="resource-chip interactive-chip">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+              Interactive
+            </a>
+            <a href="https://drive.google.com/drive/folders/1c4071mRYoX37fjjAYqgFUj-lt9cN7vc5?usp=drive_link" target="_blank" rel="noopener" class="resource-chip">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
+              Homework
+            </a>
+            <a href="https://drive.google.com/drive/folders/1yQVxpo_E5YEBGNDZuaKgPyV7anGpbx5l?usp=drive_link" target="_blank" rel="noopener" class="resource-chip">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path></svg>
+              Vocabulary
+            </a>
+            <a href="https://drive.google.com/file/d/1x8HxIiGaq3boUPej18_hjFF5RSgfauLn/view?usp=drive_link" target="_blank" rel="noopener" class="resource-chip">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="4 7 4 4 20 4 20 7"></polyline><line x1="9" y1="20" x2="15" y2="20"></line><line x1="12" y1="4" x2="12" y2="20"></line></svg>
+              Grammar
+            </a>
+            <a href="https://drive.google.com/drive/folders/11b-695VdsCpbySfkIgyss2QuWZp2bhTt?usp=drive_link" target="_blank" rel="noopener" class="resource-chip">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+              Story Books
+            </a>
+          </div>
+          <div class="level-kids-section">
+            <div class="kids-label">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/></svg>
+              For Kids
+            </div>
+            <div class="kids-links">
+              <a href="https://www.youtube.com/playlist?list=PLii5rkhsE0LecNHNQfsrFcxoG0ki_KVo_" target="_blank" rel="noopener" class="kids-link">Kids Videos</a>
+              <a href="https://www.youtube.com/playlist?list=PLii5rkhsE0LdtTknIAU8v6L1AO5A2l8pE" target="_blank" rel="noopener" class="kids-link">Vocabulary</a>
+              <a href="https://www.youtube.com/playlist?list=PLzEM-wC70hT3iHbQ3nLMDpgBL-nTHSSIq" target="_blank" rel="noopener" class="kids-link">Songs</a>
+              <a href="https://www.youtube.com/playlist?list=PLFOllrD7uK9FY81h9nlwD2B7m3B4r8ys2" target="_blank" rel="noopener" class="kids-link">Rhymes</a>
+              <a href="https://www.youtube.com/playlist?list=PLJL2Y5AGx59iuSHeEgAxczQG1CwAebF2q" target="_blank" rel="noopener" class="kids-link">King English</a>
+              <a href="https://www.youtube.com/playlist?list=PLlpAWCqcstzpkZomfDM5P2gwO4dgP0o_5" target="_blank" rel="noopener" class="kids-link">Disney</a>
+              <a href="https://www.youtube.com/playlist?list=PLtXj4U74pNC6S_8TSB2_mbPN6ydOSd18e" target="_blank" rel="noopener" class="kids-link">Cartoons</a>
+              <a href="https://www.youtube.com/playlist?list=PLJYf0JdTApCofHRdo-RXjd2uHUl1551oI" target="_blank" rel="noopener" class="kids-link">Classics</a>
+            </div>
+          </div>
+          <div class="level-card-glow"></div>
+        </div>
+
+        <!-- A1 Elementary -->
+        <div class="level-card" id="level-a1" data-level="A1">
+          <div class="level-badge-wrap">
+            <div class="level-badge badge-a1">A1</div>
+            <div class="level-difficulty">Elementary</div>
+          </div>
+          <h3 class="level-title">Elementary</h3>
+          <p class="level-desc">Build essential communication skills. Learn everyday expressions and basic sentence structures to introduce yourself and describe familiar topics.</p>
+          <div class="level-resources">
+            <a href="https://interactive.nicepage.io/" target="_blank" rel="noopener" class="resource-chip interactive-chip">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+              Interactive
+            </a>
+            <a href="https://interactive.nicepage.io/" target="_blank" rel="noopener" class="resource-chip">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
+              Homework
+            </a>
+            <a href="https://drive.google.com/drive/folders/1av_bCR-10BN2Es3IwR-A_e8xyU8OMZCO?usp=drive_link" target="_blank" rel="noopener" class="resource-chip">Vocab Vol.1</a>
+            <a href="https://drive.google.com/drive/folders/1hZsY2njXFx-Ino1qjUsZuW65swcellsX?usp=drive_link" target="_blank" rel="noopener" class="resource-chip">Vocab Vol.2</a>
+            <a href="https://drive.google.com/file/d/1_z1PE77t_YtkMM8zJv_B4JjwRQl1ORXt/view?usp=drive_link" target="_blank" rel="noopener" class="resource-chip">Grammar</a>
+            <a href="https://elllo.org/video/A1BEG/index.htm" target="_blank" rel="noopener" class="resource-chip">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M3 18v-6a9 9 0 0 1 18 0v6"></path><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"></path></svg>
+              Listening
+            </a>
+            <a href="https://drive.google.com/drive/folders/1yYElfsLJyRKZND7-BTPAA3ckgbaPUWOd?usp=drive_link" target="_blank" rel="noopener" class="resource-chip">Story Books</a>
+            <a href="https://drive.google.com/drive/folders/1cHETRda9L-c_c1ZTc4vBXJyB2yODlIMR?usp=drive_link" target="_blank" rel="noopener" class="resource-chip">Reading Vol.1</a>
+            <a href="https://drive.google.com/file/d/1lrEd2rfeH_vsrJtNeSmfEGAmTaovJu3N/view?usp=drive_link" target="_blank" rel="noopener" class="resource-chip">Reading Vol.2</a>
+            <a href="https://www.youtube.com/playlist?list=PLlcQE71Tw-F3bKWJtsNGhHKXfjIFvo4g1" target="_blank" rel="noopener" class="resource-chip">📺 Videos</a>
+          </div>
+          <div class="level-card-glow"></div>
+        </div>
+
+        <!-- A2 Pre-Intermediate -->
+        <div class="level-card" id="level-a2" data-level="A2">
+          <div class="level-badge-wrap">
+            <div class="level-badge badge-a2">A2</div>
+            <div class="level-difficulty">Pre-Intermediate</div>
+          </div>
+          <h3 class="level-title">Pre-Intermediate</h3>
+          <p class="level-desc">Expand your abilities beyond the basics. Understand frequently used expressions and communicate in simple, routine situations.</p>
+          <div class="level-resources">
+            <a href="https://interactive.nicepage.io/" target="_blank" rel="noopener" class="resource-chip interactive-chip">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+              Interactive
+            </a>
+            <a href="https://interactive.nicepage.io/" target="_blank" rel="noopener" class="resource-chip">Homework</a>
+            <a href="https://drive.google.com/drive/folders/1Bb5RYd4YqKf2ldKnpAP6y3fFz_FU71Pt?usp=drive_link" target="_blank" rel="noopener" class="resource-chip">Vocab Vol.1</a>
+            <a href="https://drive.google.com/drive/folders/1uMDNqT1JilX80_sIn36rqc25mfVB5_VR?usp=drive_link" target="_blank" rel="noopener" class="resource-chip">Vocab Vol.2</a>
+            <a href="https://drive.google.com/file/d/1WheAKMlJGq810lzlD_y2QnUF_8WkJ2ZJ/view?usp=drive_link" target="_blank" rel="noopener" class="resource-chip">Grammar</a>
+            <a href="https://elllo.org/video/A2BEG/index.htm" target="_blank" rel="noopener" class="resource-chip">Listening</a>
+            <a href="https://drive.google.com/drive/folders/1bpqsj9uj9lEP9UELcvpE-48Go9cMtCsv?usp=drive_link" target="_blank" rel="noopener" class="resource-chip">Story Books</a>
+            <a href="https://drive.google.com/drive/folders/1i6MlRDcS4wE3_Yrz7tKAKqdxdRqpLA-z?usp=drive_link" target="_blank" rel="noopener" class="resource-chip">Reading Vol.1</a>
+            <a href="https://drive.google.com/file/d/12d0UJIGOcB73Cex08AlxBlMDsA62Zg9a/view?usp=drive_link" target="_blank" rel="noopener" class="resource-chip">Reading Vol.2</a>
+            <a href="https://www.youtube.com/playlist?list=PLKeZnjFWEqLtiegu7ZtxifGh2XzQdNnTv" target="_blank" rel="noopener" class="resource-chip">Writing</a>
+            <a href="https://www.youtube.com/playlist?list=PLOCvbe7RB9fZMMtLM5IP-1oBVxjYownyc" target="_blank" rel="noopener" class="resource-chip">📺 Videos</a>
+          </div>
+          <div class="level-music-section">
+            <div class="music-label">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+              🎵 Pop Music Time
+            </div>
+            <div class="music-links">
+              <a href="https://www.youtube.com/watch?v=rY2P7lHolMw&list=RDrY2P7lHolMw&start_radio=1" target="_blank" rel="noopener" class="music-link">Part 1</a>
+              <a href="https://www.youtube.com/watch?v=MIwp4KKugSs&list=RDMIwp4KKugSs&start_radio=1" target="_blank" rel="noopener" class="music-link">Part 2</a>
+              <a href="https://www.youtube.com/watch?v=MoZhDn2k4zQ&list=RDMoZhDn2k4zQ&start_radio=1" target="_blank" rel="noopener" class="music-link">Part 3</a>
+              <a href="https://www.youtube.com/playlist?list=PLos7xCCYivJ9Oq4pNK9-D1ESAwPkVeveh" target="_blank" rel="noopener" class="music-link">Part 4</a>
+              <a href="https://www.youtube.com/watch?v=usuBIx1BHQk&list=RDusuBIx1BHQk&start_radio=1" target="_blank" rel="noopener" class="music-link">Part 5</a>
+              <a href="https://www.youtube.com/watch?v=0uG3VqA8JzE&list=RD0uG3VqA8JzE&start_radio=1" target="_blank" rel="noopener" class="music-link">Part 6</a>
+              <a href="https://www.youtube.com/watch?v=gQRtAnPL6HM&list=RDgQRtAnPL6HM&start_radio=1" target="_blank" rel="noopener" class="music-link">Part 7</a>
+              <a href="https://www.youtube.com/watch?v=KSliri4dhuc&list=RDKSliri4dhuc&start_radio=1" target="_blank" rel="noopener" class="music-link">Part 8</a>
+              <a href="https://www.youtube.com/watch?v=lJAIdl7SipU&list=RDlJAIdl7SipU&start_radio=1" target="_blank" rel="noopener" class="music-link">Part 9</a>
+            </div>
+          </div>
+          <div class="level-card-glow"></div>
+        </div>
+
+        <!-- B1 Intermediate -->
+        <div class="level-card featured-card" id="level-b1" data-level="B1">
+          <div class="featured-tag">Most Popular</div>
+          <div class="level-badge-wrap">
+            <div class="level-badge badge-b1">B1</div>
+            <div class="level-difficulty">Intermediate</div>
+          </div>
+          <h3 class="level-title">Intermediate</h3>
+          <p class="level-desc">Reach conversational fluency. Understand the main points of clear, standard input and deal with most situations encountered while traveling.</p>
+          <div class="level-resources">
+            <a href="https://interactive.nicepage.io/" target="_blank" rel="noopener" class="resource-chip interactive-chip">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+              Interactive
+            </a>
+            <a href="https://interactive.nicepage.io/" target="_blank" rel="noopener" class="resource-chip">Homework</a>
+            <a href="https://drive.google.com/drive/folders/1fL0PwyndScVtwDy_zck_8gnC-WqrlMmo?usp=drive_link" target="_blank" rel="noopener" class="resource-chip">Vocab Vol.1</a>
+            <a href="https://drive.google.com/drive/folders/1gzIJnzQ8WQX_OBaB1xV_tloH7ixK2MwF?usp=drive_link" target="_blank" rel="noopener" class="resource-chip">Vocab Vol.2</a>
+            <a href="https://drive.google.com/file/d/13hMnk1SHYEE-caK2RmRNmI_MNq584rxm/view?usp=drive_link" target="_blank" rel="noopener" class="resource-chip">Grammar</a>
+            <a href="https://elllo.org/video/B1INT/index.htm" target="_blank" rel="noopener" class="resource-chip">Listening</a>
+            <a href="https://drive.google.com/drive/folders/1cY-0WqC95fKgtVD9wENqjJchpJu6eS2R?usp=drive_link" target="_blank" rel="noopener" class="resource-chip">Story Books</a>
+            <a href="https://drive.google.com/drive/folders/1Cnhese-3unqyp9NYtinHl1oJjSfdx9tl?usp=drive_link" target="_blank" rel="noopener" class="resource-chip">Reading Vol.1</a>
+            <a href="https://drive.google.com/file/d/170Rwlaai_mSvsmkW2gFfEoDKeEdRuTXn/view?usp=drive_link" target="_blank" rel="noopener" class="resource-chip">Reading Vol.2</a>
+            <a href="https://www.youtube.com/playlist?list=PLD6t6ckHsrubRV7Wb42ggOhVNrBRAte13" target="_blank" rel="noopener" class="resource-chip">Writing</a>
+            <a href="https://www.youtube.com/@EnglishClass101/videos" target="_blank" rel="noopener" class="resource-chip">📺 Videos</a>
+            <a href="https://drive.google.com/drive/folders/1ceN1YFNZiM6FuXeBgBO5gJf3yEvYZAVz?usp=drive_link" target="_blank" rel="noopener" class="resource-chip ebook-chip">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              30 Free eBooks
+            </a>
+          </div>
+          <div class="level-music-section rap">
+            <div class="music-label">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+              🎤 Rap Music Time
+            </div>
+            <div class="music-links">
+              <a href="https://www.youtube.com/playlist?list=PLwNv9Hhd8gZjeee8SBwokNf2JhqBvYqeB" target="_blank" rel="noopener" class="music-link">Part 1</a>
+              <a href="https://www.youtube.com/playlist?list=PLOhV0FrFphUdkuWPE2bzJEsGxXMRKVkoM" target="_blank" rel="noopener" class="music-link">Part 2</a>
+              <a href="https://www.youtube.com/watch?v=Z50N6gL136M&list=RDZ50N6gL136M&start_radio=1" target="_blank" rel="noopener" class="music-link">Part 3</a>
+              <a href="https://www.youtube.com/watch?v=rwYrEEka1mc&list=RDrwYrEEka1mc&start_radio=1" target="_blank" rel="noopener" class="music-link">Part 4</a>
+              <a href="https://www.youtube.com/watch?v=IOO30CU6VmA&list=RDIOO30CU6VmA&start_radio=1" target="_blank" rel="noopener" class="music-link">Part 5</a>
+              <a href="https://www.youtube.com/watch?v=7tLGfZWScwg&list=RD7tLGfZWScwg&start_radio=1" target="_blank" rel="noopener" class="music-link">Part 6</a>
+              <a href="https://www.youtube.com/watch?v=tPOy9Ek5u98" target="_blank" rel="noopener" class="music-link">Part 7</a>
+            </div>
+          </div>
+          <div class="level-card-glow"></div>
+        </div>
+
+        <!-- B2 Upper-Intermediate -->
+        <div class="level-card" id="level-b2" data-level="B2">
+          <div class="level-badge-wrap">
+            <div class="level-badge badge-b2">B2</div>
+            <div class="level-difficulty">Upper-Intermediate</div>
+          </div>
+          <h3 class="level-title">Upper-Intermediate</h3>
+          <p class="level-desc">Achieve strong command of English. Understand complex texts and interact fluently and spontaneously with native speakers.</p>
+          <div class="level-resources">
+            <a href="https://interactive.nicepage.io/" target="_blank" rel="noopener" class="resource-chip interactive-chip">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+              Interactive
+            </a>
+            <a href="https://interactive.nicepage.io/" target="_blank" rel="noopener" class="resource-chip">Homework</a>
+            <a href="https://drive.google.com/drive/folders/1U9D1XvKYY-LcAC3FV1H6Lc_ZjSO5Db7g?usp=drive_link" target="_blank" rel="noopener" class="resource-chip">Vocab Vol.1</a>
+            <a href="https://drive.google.com/drive/folders/16x_fIWqSHbnX9w76FmYlLS1wq4QQfJvh?usp=drive_link" target="_blank" rel="noopener" class="resource-chip">Vocab Vol.2</a>
+            <a href="https://drive.google.com/file/d/1i5RRwprDxXDLgOaXoxNUGJCBWzfKjNp5/view?usp=drive_link" target="_blank" rel="noopener" class="resource-chip">Grammar</a>
+            <a href="https://elllo.org/video/B2INT/index.htm" target="_blank" rel="noopener" class="resource-chip">Listening</a>
+            <a href="https://drive.google.com/drive/folders/1RuxDK-T-jZEn6MjVG4EMswXMP4XtblRZ?usp=drive_link" target="_blank" rel="noopener" class="resource-chip">Story Books</a>
+            <a href="https://drive.google.com/drive/folders/1oXY0B1GtTdrpfVzsYAIR2Mc6B2FoN33K?usp=drive_link" target="_blank" rel="noopener" class="resource-chip">Reading Vol.1</a>
+            <a href="https://drive.google.com/file/d/1WAExiCEHvcYdFwXnSmM9tC4BfF8jJeXp/view?usp=drive_link" target="_blank" rel="noopener" class="resource-chip">Reading Vol.2</a>
+            <a href="https://interactive.nicepage.io/" target="_blank" rel="noopener" class="resource-chip">SAT Word Bank 1</a>
+            <a href="https://interactive.nicepage.io/" target="_blank" rel="noopener" class="resource-chip">SAT Word Bank 2</a>
+            <a href="https://interactive.nicepage.io/" target="_blank" rel="noopener" class="resource-chip">SAT Word Bank 3</a>
+          </div>
+          <div class="level-card-glow"></div>
+        </div>
+
+        <!-- C1-C2 Advanced -->
+        <div class="level-card" id="level-c1" data-level="C1-C2">
+          <div class="level-badge-wrap">
+            <div class="level-badge badge-c">C1-C2</div>
+            <div class="level-difficulty">Advanced · Mastery</div>
+          </div>
+          <h3 class="level-title">Advanced & Mastery</h3>
+          <p class="level-desc">Reach near-native proficiency. Express yourself fluently, spontaneously and precisely, understanding virtually everything read or heard.</p>
+          <div class="level-resources">
+            <a href="https://www.youtube.com/playlist?list=PLUmxR-jWRHGTVPT33_AJR4gcmxZNN6diH" target="_blank" rel="noopener" class="resource-chip">Listening Vol.1</a>
+            <a href="https://www.youtube.com/playlist?list=PLpFNTvMhF5pXxioa7PL06yvGpnp-eitnP" target="_blank" rel="noopener" class="resource-chip">Listening Vol.2</a>
+            <a href="https://www.youtube.com/@AdvancedlearnersStudio" target="_blank" rel="noopener" class="resource-chip">Listening Vol.3</a>
+            <a href="https://www.youtube.com/playlist?list=PLcetZ6gSk96-FECmH9l7Vlx5VDigvgZpt" target="_blank" rel="noopener" class="resource-chip">Listening Vol.4</a>
+            <a href="https://www.youtube.com/@TED/videos" target="_blank" rel="noopener" class="resource-chip ted-chip">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><polygon points="10,8 16,12 10,16 10,8"/></svg>
+              TED Talks
+            </a>
+            <a href="https://www.youtube.com/playlist?list=PLQVMXF-jeeBRkIZ13Xv-l-4qdkiv3HVbs" target="_blank" rel="noopener" class="resource-chip">Synonyms</a>
+          </div>
+          <div class="level-music-section business">
+            <div class="music-label">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+              💼 Business English
+            </div>
+            <div class="music-links">
+              <a href="https://www.youtube.com/playlist?list=PLs_glF4TIn5a_gCoap4RgS1pzj9DNyGtO" target="_blank" rel="noopener" class="music-link">Learn Business</a>
+              <a href="https://www.youtube.com/playlist?list=PL1Vm3teiMVkbPPrTU1KBeo16exVGr4ro0" target="_blank" rel="noopener" class="music-link">Lessons</a>
+              <a href="https://www.youtube.com/playlist?list=PLD_5T89Ssbn1SshjPiZEKHgLDZn5al_8k" target="_blank" rel="noopener" class="music-link">Be Professional</a>
+              <a href="https://www.youtube.com/playlist?list=PLxSz4mPLHWDb5ilkSD089gY2UwKiP72S7" target="_blank" rel="noopener" class="music-link">Business English</a>
+              <a href="https://www.youtube.com/playlist?list=PLcetZ6gSk969oGvAI0e4_PgVnlGbm64bp" target="_blank" rel="noopener" class="music-link">English at Work</a>
+              <a href="https://www.youtube.com/playlist?list=PLT_K2L_X34fsRN-pUutFdhY172Q98UjBw" target="_blank" rel="noopener" class="music-link">Podcast</a>
+              <a href="https://www.youtube.com/watch?v=YMtvlK2fALY" target="_blank" rel="noopener" class="music-link">Phrases</a>
+            </div>
+          </div>
+          <div class="level-card-glow"></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROGRESS BAR / CEFR SCALE ===== -->
+  <section class="cefr-section" id="resources">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">CEFR Framework</div>
+        <h2 class="section-title">Your Learning <span class="gradient-text">Roadmap</span></h2>
+        <p class="section-desc">The Common European Framework of Reference for Languages — a globally recognized standard to measure language proficiency.</p>
+      </div>
+      <div class="cefr-track">
+        <div class="cefr-item" id="cefr-a0">
+          <div class="cefr-dot dot-a0"></div>
+          <div class="cefr-label">A0</div>
+          <div class="cefr-name">Absolute Beginner</div>
+        </div>
+        <div class="cefr-connector"></div>
+        <div class="cefr-item" id="cefr-a1">
+          <div class="cefr-dot dot-a1"></div>
+          <div class="cefr-label">A1</div>
+          <div class="cefr-name">Elementary</div>
+        </div>
+        <div class="cefr-connector"></div>
+        <div class="cefr-item" id="cefr-a2">
+          <div class="cefr-dot dot-a2"></div>
+          <div class="cefr-label">A2</div>
+          <div class="cefr-name">Pre-Intermediate</div>
+        </div>
+        <div class="cefr-connector"></div>
+        <div class="cefr-item" id="cefr-b1">
+          <div class="cefr-dot dot-b1"></div>
+          <div class="cefr-label">B1</div>
+          <div class="cefr-name">Intermediate</div>
+        </div>
+        <div class="cefr-connector"></div>
+        <div class="cefr-item" id="cefr-b2">
+          <div class="cefr-dot dot-b2"></div>
+          <div class="cefr-label">B2</div>
+          <div class="cefr-name">Upper-Intermediate</div>
+        </div>
+        <div class="cefr-connector"></div>
+        <div class="cefr-item" id="cefr-c">
+          <div class="cefr-dot dot-c"></div>
+          <div class="cefr-label">C1-C2</div>
+          <div class="cefr-name">Advanced</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FEATURES SECTION ===== -->
+  <section class="features-section" id="about">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Why Choose Us</div>
+        <h2 class="section-title">Everything You Need to <span class="gradient-text">Succeed</span></h2>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card" id="feature-interactive">
+          <div class="feature-icon">⚡</div>
+          <h3 class="feature-title">Interactive Lessons</h3>
+          <p class="feature-desc">Engage with dynamic, interactive exercises designed to make learning fun and effective. Practice in real contexts.</p>
+        </div>
+        <div class="feature-card" id="feature-structure">
+          <div class="feature-icon">🗺️</div>
+          <h3 class="feature-title">Structured Path</h3>
+          <p class="feature-desc">Follow a clear CEFR-aligned learning path from A0 to C2. Every step is planned so you always know what's next.</p>
+        </div>
+        <div class="feature-card" id="feature-vocab">
+          <div class="feature-icon">📖</div>
+          <h3 class="feature-title">Rich Vocabulary</h3>
+          <p class="feature-desc">Curated vocabulary lists at every level, including SAT word banks for advanced learners aiming for academic excellence.</p>
+        </div>
+        <div class="feature-card" id="feature-listening">
+          <div class="feature-icon">🎧</div>
+          <h3 class="feature-title">Listening Practice</h3>
+          <p class="feature-desc">Develop your ear with carefully selected listening resources, from beginner conversations to advanced TED Talks.</p>
+        </div>
+        <div class="feature-card" id="feature-music">
+          <div class="feature-icon">🎵</div>
+          <h3 class="feature-title">Music & Entertainment</h3>
+          <p class="feature-desc">Learn English through pop music, rap, cartoons, and Disney movies. Education that feels like entertainment.</p>
+        </div>
+        <div class="feature-card" id="feature-business">
+          <div class="feature-icon">💼</div>
+          <h3 class="feature-title">Business English</h3>
+          <p class="feature-desc">Specialized business English resources for professionals who need to communicate effectively in the workplace.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA SECTION ===== -->
+  <section class="cta-section">
+    <div class="container">
+      <div class="cta-card" id="cta-card">
+        <div class="cta-glow"></div>
+        <div class="cta-content">
+          <div class="cta-badge">🚀 Start Today — It's Free</div>
+          <h2 class="cta-title">Ready to Master English?</h2>
+          <p class="cta-desc">Join thousands of students from Baku who have transformed their English skills with our platform. Choose your level and start your journey today.</p>
+          <div class="cta-actions">
+            <a href="#levels" class="btn btn-primary btn-lg" id="cta-start-btn">Pick Your Level</a>
+            <a href="https://drive.google.com/drive/folders/1ceN1YFNZiM6FuXeBgBO5gJf3yEvYZAVz?usp=drive_link" target="_blank" rel="noopener" class="btn btn-ghost btn-lg" id="cta-ebooks-btn">Download 30 Free eBooks</a>
+          </div>
+        </div>
+        <div class="cta-decoration">
+          <div class="cta-circle c1"></div>
+          <div class="cta-circle c2"></div>
+          <div class="cta-circle c3"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#" class="nav-logo footer-logo">
+            <span class="logo-icon">🌟</span>
+            <span class="logo-text">General<span class="logo-accent">English</span></span>
+          </a>
+          <p class="footer-tagline">Baku's #1 English Learning Platform</p>
+          <p class="footer-sub">Helping students from A0 to C2, one lesson at a time.</p>
+        </div>
+        <div class="footer-links-grid">
+          <div class="footer-col">
+            <h4 class="footer-col-title">Levels</h4>
+            <ul>
+              <li><a href="#level-a0">A0 — Beginner</a></li>
+              <li><a href="#level-a1">A1 — Elementary</a></li>
+              <li><a href="#level-a2">A2 — Pre-Intermediate</a></li>
+              <li><a href="#level-b1">B1 — Intermediate</a></li>
+              <li><a href="#level-b2">B2 — Upper-Intermediate</a></li>
+              <li><a href="#level-c1">C1-C2 — Advanced</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4 class="footer-col-title">Resources</h4>
+            <ul>
+              <li><a href="https://elllo.org/video/A1BEG/index.htm" target="_blank" rel="noopener">Listening Practice</a></li>
+              <li><a href="https://drive.google.com/drive/folders/1ceN1YFNZiM6FuXeBgBO5gJf3yEvYZAVz?usp=drive_link" target="_blank" rel="noopener">30 Free eBooks</a></li>
+              <li><a href="https://www.youtube.com/@TED/videos" target="_blank" rel="noopener">TED Talks</a></li>
+              <li><a href="https://www.youtube.com/playlist?list=PLs_glF4TIn5a_gCoap4RgS1pzj9DNyGtO" target="_blank" rel="noopener">Business English</a></li>
+              <li><a href="https://www.youtube.com/@EnglishClass101/videos" target="_blank" rel="noopener">English Class 101</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4 class="footer-col-title">Quick Start</h4>
+            <ul>
+              <li><a href="#levels">Choose Your Level</a></li>
+              <li><a href="#cefr-section">CEFR Framework</a></li>
+              <li><a href="#about">Features</a></li>
+              <li><a href="https://interactive.nicepage.io/" target="_blank" rel="noopener">Interactive Lessons</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 General English Platform — Baku, Azerbaijan 🇦🇿</p>
+        <p class="footer-made">Made with ❤️ for English learners</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
